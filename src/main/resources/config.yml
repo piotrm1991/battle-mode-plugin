@@ -1,0 +1,42 @@
+battle-mode:
+  items:
+    snowball:
+      number: 30
+      name: 'BattleMode SnowBall'
+      key: 'snowball_battle_mode_key'
+      description:
+        - 'Snowball for Battle Mode'
+        - 'Destroys blocks!'
+    experience-bottle:
+      number: 20
+      name: 'BattleMode Experience Bottle'
+      key: 'bottle_battle_mode_key'
+      description:
+        - 'Experience Bottle for Battle Mode'
+        - 'Destroys blocks'
+  gui:
+    title: 'BATTLE MODE GUI'
+    items:
+      accept:
+        name: 'ACCEPT'
+        key: 'gui-accept-key'
+        description-on: 'Click, to turn Battle Mode ON.'
+        description-off: 'Click, to turn Battle Mode OFF.'
+      decline:
+        name: 'DECLINE'
+        key: 'gui-decline-key'
+        description: 'Click, to EXIT menu.'
+      tile:
+        name-on: 'BATTLE MODE IS ON'
+        description-on:
+          - 'Click ACCEPT, to turn Battle Mode OFF.'
+          - 'Click DECLINE, to EXIT menu.'
+        name-off: 'BATTLE MODE IS OFF'
+        description-off:
+          - 'Click ACCEPT, to turn Battle Mode ON.'
+          - 'Click DECLINE, to EXIT menu.'
+  message:
+    start-battle: 'The Battle Started!!'
+    stop-battle: 'Battle Mode has stopped.'
+    no-permission: "You don't have permission to use this command."
+    can-not-use-command: "This commend can't be used here."

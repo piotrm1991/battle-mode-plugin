@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="battle-mode-plugin:jar">
+    <output-path>$PROJECT_DIR$/../Spigot Server/plugins</output-path>
+    <root id="archive" name="battle-mode-plugin.jar">
+      <element id="module-output" name="battle-mode-plugin" />
+    </root>
+  </artifact>
+</component>

@@ -1,0 +1,11 @@
+main: me.piotrm.MCBattlePlugin
+name: battle
+api-version: 1.21.8
+version: 1.0
+commands:
+  battle:
+    description: Battle Mode
+    usage: /<command>
+permissions:
+  battle.admin:
+    description: Allows player to run the /battle command
